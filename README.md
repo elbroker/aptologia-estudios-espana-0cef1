@@ -1,4 +1,4 @@
-# Estudios de vivienda: España (2522 estudios abiertos de Aptología)
+# Estudios de vivienda: España (2523 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-espana-0cef1/
 
@@ -769,6 +769,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Bilbao (España) vs Tomar (Portugal): Bilbao (España) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-bilbao-es-vs-tomar-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-bilbao-es-vs-tomar-pt> |
 | [Venta en Bilbao (España) vs Ubatuba (Brasil): Bilbao (España) es 2,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-bilbao-es-vs-ubatuba-br.html) | <https://www.aptologia.com/estudios/comparar-venta-bilbao-es-vs-ubatuba-br> |
 | [Venta en Bilbao (España) vs Valencia (España): Bilbao (España) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-bilbao-vs-valencia.html) | <https://www.aptologia.com/estudios/comparar-venta-bilbao-vs-valencia> |
+| [Venta en Bilbao (España) vs Valladolid (España): Bilbao (España) es 1,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-bilbao-vs-valladolid.html) | <https://www.aptologia.com/estudios/comparar-venta-bilbao-vs-valladolid> |
 | [Venta en Bilbao (España) vs Versailles (Francia): Versailles (Francia) es 1,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-bilbao-es-vs-versailles-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-bilbao-es-vs-versailles-fr> |
 | [Venta en Bilbao (España) vs Vila Nova de Cerveira (Portugal): Bilbao (España) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-bilbao-es-vs-vila-nova-de-cerveira-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-bilbao-es-vs-vila-nova-de-cerveira-pt> |
 | [Venta en Bilbao (España) vs Vila Nova de Famalicão (Portugal): Bilbao (España) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-bilbao-es-vs-vila-nova-de-famalicao-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-bilbao-es-vs-vila-nova-de-famalicao-pt> |
