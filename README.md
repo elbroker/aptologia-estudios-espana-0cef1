@@ -1,4 +1,4 @@
-# Estudios de vivienda: España (3319 estudios abiertos de Aptología)
+# Estudios de vivienda: España (3320 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-espana-0cef1/
 
@@ -1852,6 +1852,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Granada (España) vs Royan (Francia): Royan (Francia) es 1,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-granada-es-vs-royan-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-granada-es-vs-royan-fr> |
 | [Venta en Granada (España) vs Saint-Maur-des-Fossés (Francia): Saint-Maur-des-Fossés (Francia) es 1,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-granada-es-vs-saint-maur-des-fosses-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-granada-es-vs-saint-maur-des-fosses-fr> |
 | [Venta en Granada (España) vs Saint-Étienne (Francia): Granada (España) es 3,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-granada-es-vs-saint-etienne-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-granada-es-vs-saint-etienne-fr> |
+| [Venta en Granada (España) vs Salta (Argentina): Granada (España) es 2,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-granada-es-vs-salta-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-granada-es-vs-salta-ar> |
 | [Venta en Granada (España) vs San Isidro (Argentina): Granada (España) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-granada-es-vs-san-isidro-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-granada-es-vs-san-isidro-ar> |
 | [Venta en Granada (España) vs San Miguel de Tucumán (Argentina): Granada (España) es 3,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-granada-es-vs-san-miguel-de-tucuman-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-granada-es-vs-san-miguel-de-tucuman-ar> |
 | [Venta en Granada (España) vs Santa Clara del Mar (Argentina): Granada (España) es 3,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-granada-es-vs-santa-clara-del-mar-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-granada-es-vs-santa-clara-del-mar-ar> |
