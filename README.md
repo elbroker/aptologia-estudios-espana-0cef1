@@ -1,4 +1,4 @@
-# Estudios de vivienda: España (3320 estudios abiertos de Aptología)
+# Estudios de vivienda: España (3321 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-espana-0cef1/
 
@@ -60,6 +60,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en A Coruña (España) vs General San Martín (Argentina): A Coruña (España) es 4,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-a-coruna-es-vs-general-san-martin-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-a-coruna-es-vs-general-san-martin-ar> |
 | [Venta en A Coruña (España) vs Granada (España): A Coruña (España) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-a-coruna-vs-granada.html) | <https://www.aptologia.com/estudios/comparar-venta-a-coruna-vs-granada> |
 | [Venta en A Coruña (España) vs Guadalajara (México): A Coruña (España) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-a-coruna-es-vs-guadalajara-mx.html) | <https://www.aptologia.com/estudios/comparar-venta-a-coruna-es-vs-guadalajara-mx> |
+| [Venta en A Coruña (España) vs Guayaquil (Ecuador): A Coruña (España) es 1,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-a-coruna-es-vs-guayaquil-ec.html) | <https://www.aptologia.com/estudios/comparar-venta-a-coruna-es-vs-guayaquil-ec> |
 | [Venta en A Coruña (España) vs Hortolândia (Brasil): A Coruña (España) es 6,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-a-coruna-es-vs-hortolandia-br.html) | <https://www.aptologia.com/estudios/comparar-venta-a-coruna-es-vs-hortolandia-br> |
 | [Venta en A Coruña (España) vs Hurlingham (Argentina): A Coruña (España) es 4,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-a-coruna-es-vs-hurlingham-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-a-coruna-es-vs-hurlingham-ar> |
 | [Venta en A Coruña (España) vs Itabirito (Brasil): A Coruña (España) es 11,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-a-coruna-es-vs-itabirito-br.html) | <https://www.aptologia.com/estudios/comparar-venta-a-coruna-es-vs-itabirito-br> |
