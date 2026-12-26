@@ -1,4 +1,4 @@
-# Estudios de vivienda: España (3725 estudios abiertos de Aptología)
+# Estudios de vivienda: España (3726 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-espana-0cef1/
 
@@ -1107,6 +1107,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Bilbao (España) vs Ostende (Bélgica): Bilbao (España) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-bilbao-es-vs-ostende-be.html) | <https://www.aptologia.com/estudios/comparar-venta-bilbao-es-vs-ostende-be> |
 | [Venta en Bilbao (España) vs Ourense (España): Bilbao (España) es 1,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-bilbao-vs-ourense.html) | <https://www.aptologia.com/estudios/comparar-venta-bilbao-vs-ourense> |
 | [Venta en Bilbao (España) vs Palma de Mallorca (España): Palma de Mallorca (España) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-bilbao-vs-palma-de-mallorca.html) | <https://www.aptologia.com/estudios/comparar-venta-bilbao-vs-palma-de-mallorca> |
+| [Venta en Bilbao (España) vs Palmela (Portugal): Palmela (Portugal) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-bilbao-es-vs-palmela-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-bilbao-es-vs-palmela-pt> |
 | [Venta en Bilbao (España) vs Papudo (Chile): Bilbao (España) es 1,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-bilbao-es-vs-papudo-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-bilbao-es-vs-papudo-cl> |
 | [Venta en Bilbao (España) vs Pau (Francia): Bilbao (España) es 2,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-bilbao-es-vs-pau-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-bilbao-es-vs-pau-fr> |
 | [Venta en Bilbao (España) vs Paulínia (Brasil): Bilbao (España) es 2,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-bilbao-es-vs-paulinia-br.html) | <https://www.aptologia.com/estudios/comparar-venta-bilbao-es-vs-paulinia-br> |
