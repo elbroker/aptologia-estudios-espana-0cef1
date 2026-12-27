@@ -1,4 +1,4 @@
-# Estudios de vivienda: España (4344 estudios abiertos de Aptología)
+# Estudios de vivienda: España (4345 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-espana-0cef1/
 
@@ -4016,6 +4016,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Salamanca (España) vs Santa Cruz (Portugal): Santa Cruz (Portugal) es 2,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-salamanca-es-vs-santa-cruz-de-la-sierra-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-salamanca-es-vs-santa-cruz-de-la-sierra-pt> |
 | [Venta en Salamanca (España) vs Santa María (Argentina): Salamanca (España) es 1,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-salamanca-es-vs-santa-maria-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-salamanca-es-vs-santa-maria-ar> |
 | [Venta en Salamanca (España) vs Santa Rosa (Brasil): Salamanca (España) es 4,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-salamanca-es-vs-santa-rosa-br.html) | <https://www.aptologia.com/estudios/comparar-venta-salamanca-es-vs-santa-rosa-br> |
+| [Venta en Salamanca (España) vs Santa Teresita (Argentina): Salamanca (España) es 6,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-salamanca-es-vs-santa-teresita-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-salamanca-es-vs-santa-teresita-ar> |
 | [Venta en Salamanca (España) vs Santiago (Chile): Salamanca (España) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-salamanca-es-vs-santiago-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-salamanca-es-vs-santiago-cl> |
 | [Venta en Salamanca (España) vs Santo Domingo (República Dominicana): Salamanca (España) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-salamanca-es-vs-santo-domingo-do.html) | <https://www.aptologia.com/estudios/comparar-venta-salamanca-es-vs-santo-domingo-do> |
 | [Venta en Salamanca (España) vs Sapucaia do Sul (Brasil): Salamanca (España) es 4,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-salamanca-es-vs-sapucaia-do-sul-br.html) | <https://www.aptologia.com/estudios/comparar-venta-salamanca-es-vs-sapucaia-do-sul-br> |
