@@ -1,4 +1,4 @@
-# Estudios de vivienda: España (4725 estudios abiertos de Aptología)
+# Estudios de vivienda: España (4726 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-espana-0cef1/
 
@@ -1085,6 +1085,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Badajoz (España) vs Villa Allende (Argentina): Badajoz (España) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-badajoz-es-vs-villa-allende-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-badajoz-es-vs-villa-allende-ar> |
 | [Venta en Badajoz (España) vs Villa Carlos Paz (Argentina): Badajoz (España) es 1,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-badajoz-es-vs-villa-carlos-paz-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-badajoz-es-vs-villa-carlos-paz-ar> |
 | [Venta en Badajoz (España) vs Villa Robles (Argentina): Badajoz (España) es 1,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-badajoz-es-vs-villa-robles-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-badajoz-es-vs-villa-robles-ar> |
+| [Venta en Badajoz (España) vs Villarrica (Chile): Villarrica (Chile) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-badajoz-es-vs-villarrica-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-badajoz-es-vs-villarrica-cl> |
 | [Venta en Badajoz (España) vs Villeurbanne (Francia): Villeurbanne (Francia) es 1,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-badajoz-es-vs-villeurbanne-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-badajoz-es-vs-villeurbanne-fr> |
 | [Venta en Badajoz (España) vs West Kelowna (Canadá): West Kelowna (Canadá) es 2,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-badajoz-es-vs-west-kelowna-ca.html) | <https://www.aptologia.com/estudios/comparar-venta-badajoz-es-vs-west-kelowna-ca> |
 | [Venta en Badajoz (España) vs Yerba Buena (Argentina): Yerba Buena (Argentina) es 1,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-0cef1/comparar-venta-badajoz-es-vs-yerba-buena-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-badajoz-es-vs-yerba-buena-ar> |
